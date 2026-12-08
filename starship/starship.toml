@@ -1,0 +1,41 @@
+command_timeout = 300
+
+"$schema" = 'https://starship.rs/config-schema.json'
+
+[azure]
+symbol = "☁️ "
+
+[erlang]
+symbol = "ⓔ "
+
+[nodejs]
+symbol = "[⬢](bold green) "
+
+[pulumi]
+symbol = "🧊 "
+
+[username]
+show_always = true
+
+[git_status]
+disabled = true
+
+[cmd_duration]
+min_time = 2000
+
+[battery]
+full_symbol = "• "
+charging_symbol = "⇡ "
+discharging_symbol = "⇣ "
+unknown_symbol = "❓ "
+empty_symbol = "❗ "
+paused_symbol = "⏸ "
+
+[[battery.display]]
+threshold = 20
+
+[git_branch]
+symbol = "⎇ "
+
+[gcloud]
+disabled = true
